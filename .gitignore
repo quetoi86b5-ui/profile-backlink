@@ -1,0 +1,17 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Never commit real run data or credentials
+*.xlsx
+!templates/*.xlsx
+*.env
+.env*
+runs/
+private/
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,33 @@
+<!--
+  Paste into the <head> of the main website's home page (or About page).
+  - Use "LocalBusiness" (or a subtype such as "AccountingService") instead of "Organization" if the business serves customers at an address.
+  - sameAs: list only OFFICIAL profiles that verified live (from the master list) — strongest first, 10–30 URLs is plenty.
+  - Validate with https://validator.schema.org/ and Google's Rich Results Test.
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://example.com/#organization",
+  "name": "Example Co.",
+  "legalName": "Example Services Company Limited",
+  "url": "https://example.com/",
+  "logo": "https://example.com/logo-square-800.png",
+  "foundingDate": "2018",
+  "taxID": "0000000000",
+  "email": "info@example.com",
+  "telephone": "+84-900-000-000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1 Example Street, Example Ward",
+    "addressLocality": "Ho Chi Minh City",
+    "addressCountry": "VN"
+  },
+  "sameAs": [
+    "https://www.facebook.com/exampleco",
+    "https://about.me/exampleco",
+    "https://www.crunchbase.com/organization/example-co",
+    "https://medium.com/@exampleco"
+  ]
+}
+</script>

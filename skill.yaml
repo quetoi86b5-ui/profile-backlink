@@ -1,0 +1,20 @@
+name: profile-backlink
+title: Business Profile Registration
+description: Register a business across directories and profile sites in time-boxed passes, with one locked identity, Google-first sign-in, and a parked list for blocked sites.
+version: 1.1.0
+license: MIT
+author: quetoi86b5-ui
+repository: https://github.com/quetoi86b5-ui/profile-backlink
+category: Business
+tags:
+  - seo
+  - local-seo
+  - citations
+  - business-profiles
+  - backlinks
+  - browser-automation
+languages:
+  - en
+  - vi
+entry: SKILL.md
+include_in_prompt: false
